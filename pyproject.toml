@@ -1,0 +1,14 @@
+[project]
+name = "gemini-ocr"
+version = "0.1.0"
+description = "Google Cloud Vision API based OCR tool for Korean text detection"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Your Name", email = "your.email@example.com" }
+]
+
+dependencies = [
+    "google-cloud-vision>=3.4.0",
+]
+

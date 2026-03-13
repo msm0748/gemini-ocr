@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# uv / venv
+.venv/
+venv/
+env/
+
+# 서비스 계정 키 (절대 커밋 금지)
+*.json
+!package.json
+
+# 환경 변수
+.env
+.env.*
+
+# 이미지 파일 (테스트용)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
